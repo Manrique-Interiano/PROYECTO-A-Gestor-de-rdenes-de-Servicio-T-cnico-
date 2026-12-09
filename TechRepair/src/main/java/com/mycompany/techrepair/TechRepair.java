@@ -3,7 +3,7 @@
  */
 
 package com.mycompany.techrepair;
-
+import vista.FrmTechRepair;
 import modelo.EquipoReparacion;
 import modelo.Laptop;
 import modelo.Smartphone;
@@ -18,7 +18,8 @@ import servicio.GestorTaller;
 public class TechRepair {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        
+        java.awt.EventQueue.invokeLater(() -> new FrmTechRepair().setVisible(true));
         
         //EquipoReparacion cliente = new EquipoReparacion("Manrique Interiano", "Tiene un problema con la Pantalla", "GARANTIA",25, 1,1);
         
