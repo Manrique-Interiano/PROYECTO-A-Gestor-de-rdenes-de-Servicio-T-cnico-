@@ -4,36 +4,6 @@
   <NonVisualComponents>
     <Component class="javax.swing.ButtonGroup" name="buttonGroup1">
     </Component>
-    <Component class="javax.swing.ButtonGroup" name="buttonGroup2">
-    </Component>
-    <Component class="javax.swing.ButtonGroup" name="buttonGroup3">
-    </Component>
-    <Component class="javax.swing.JLabel" name="jLabel7">
-      <Properties>
-        <Property name="text" type="java.lang.String" value="jLabel7"/>
-      </Properties>
-    </Component>
-    <Container class="javax.swing.JScrollPane" name="jScrollPane1">
-      <AuxValues>
-        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
-      </AuxValues>
-
-      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
-      <SubComponents>
-        <Component class="javax.swing.JTable" name="jTable1">
-          <Properties>
-            <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
-              <Table columnCount="4" rowCount="4">
-                <Column editable="true" title="Title 1" type="java.lang.Object"/>
-                <Column editable="true" title="Title 2" type="java.lang.Object"/>
-                <Column editable="true" title="Title 3" type="java.lang.Object"/>
-                <Column editable="true" title="Title 4" type="java.lang.Object"/>
-              </Table>
-            </Property>
-          </Properties>
-        </Component>
-      </SubComponents>
-    </Container>
   </NonVisualComponents>
   <Properties>
     <Property name="defaultCloseOperation" type="int" value="3"/>
@@ -227,7 +197,7 @@
                       <Group type="102" attributes="0">
                           <Group type="103" groupAlignment="0" attributes="0">
                               <Group type="102" attributes="0">
-                                  <Component id="cmbtipoequipo" min="-2" pref="187" max="-2" attributes="0"/>
+                                  <Component id="cmbTipoEquipo" min="-2" pref="187" max="-2" attributes="0"/>
                                   <EmptySpace min="0" pref="250" max="32767" attributes="0"/>
                               </Group>
                               <Group type="102" attributes="0">
@@ -264,7 +234,7 @@
                   <EmptySpace pref="34" max="32767" attributes="0"/>
                   <Component id="jLabel4" min="-2" max="-2" attributes="0"/>
                   <EmptySpace max="-2" attributes="0"/>
-                  <Component id="cmbtipoequipo" min="-2" max="-2" attributes="0"/>
+                  <Component id="cmbTipoEquipo" min="-2" max="-2" attributes="0"/>
                   <EmptySpace min="-2" pref="27" max="-2" attributes="0"/>
               </Group>
           </Group>
@@ -299,14 +269,13 @@
             <Property name="text" type="java.lang.String" value="Tipo de Equipo"/>
           </Properties>
         </Component>
-        <Component class="javax.swing.JComboBox" name="cmbtipoequipo">
+        <Component class="javax.swing.JComboBox" name="cmbTipoEquipo">
           <Properties>
             <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
-              <StringArray count="4">
+              <StringArray count="3">
                 <StringItem index="0" value="Smartphone"/>
                 <StringItem index="1" value="Laptop"/>
                 <StringItem index="2" value="Consola de Videojuegos"/>
-                <StringItem index="3" value=" "/>
               </StringArray>
             </Property>
           </Properties>
@@ -380,7 +349,7 @@
             <Property name="buttonGroup" type="javax.swing.ButtonGroup" editor="org.netbeans.modules.form.RADComponent$ButtonGroupPropertyEditor">
               <ComponentRef name="buttonGroup1"/>
             </Property>
-            <Property name="text" type="java.lang.String" value="Garantia"/>
+            <Property name="text" type="java.lang.String" value="Garant&#xed;a"/>
           </Properties>
         </Component>
       </SubComponents>
@@ -424,12 +393,12 @@
       <SubComponents>
         <Component class="javax.swing.JCheckBox" name="chkrespaldo">
           <Properties>
-            <Property name="text" type="java.lang.String" value="Respaldo"/>
+            <Property name="text" type="java.lang.String" value="Respaldo de datos"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JCheckBox" name="chklimpieza">
           <Properties>
-            <Property name="text" type="java.lang.String" value="Limpieza"/>
+            <Property name="text" type="java.lang.String" value="Limpieza interna"/>
           </Properties>
         </Component>
       </SubComponents>
@@ -482,7 +451,7 @@
       <SubComponents>
         <Component class="javax.swing.JCheckBox" name="chkpantalla">
           <Properties>
-            <Property name="text" type="java.lang.String" value="Cambio Pantalla"/>
+            <Property name="text" type="java.lang.String" value="Cambio de pantalla"/>
           </Properties>
         </Component>
       </SubComponents>
@@ -498,12 +467,11 @@
     <Component class="javax.swing.JComboBox" name="cmbfiltro">
       <Properties>
         <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
-          <StringArray count="5">
+          <StringArray count="4">
             <StringItem index="0" value="TODOS"/>
             <StringItem index="1" value="RECIBIDO"/>
             <StringItem index="2" value="EN_DIAGNOSTICO"/>
             <StringItem index="3" value="LISTO_ENTREGA"/>
-            <StringItem index="4" value=" "/>
           </StringArray>
         </Property>
       </Properties>
@@ -528,7 +496,7 @@
                 <Column editable="false" title="Orden" type="java.lang.Object"/>
                 <Column editable="false" title="Cliente" type="java.lang.Object"/>
                 <Column editable="false" title="Tipo" type="java.lang.Object"/>
-                <Column editable="false" title="Especificacion" type="java.lang.Object"/>
+                <Column editable="false" title="Especificaci&#xf3;n" type="java.lang.Object"/>
                 <Column editable="false" title="Urgencia" type="java.lang.Object"/>
                 <Column editable="false" title="Estado" type="java.lang.Object"/>
                 <Column editable="false" title="Presupuesto" type="java.lang.Object"/>
@@ -582,7 +550,7 @@
     </Container>
     <Component class="javax.swing.JButton" name="btnregistrar">
       <Properties>
-        <Property name="text" type="java.lang.String" value="REGISTRAR"/>
+        <Property name="text" type="java.lang.String" value="Registrar Orden"/>
       </Properties>
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnregistrarActionPerformed"/>
@@ -590,7 +558,7 @@
     </Component>
     <Component class="javax.swing.JButton" name="btnavanzar">
       <Properties>
-        <Property name="text" type="java.lang.String" value="AVANZAR"/>
+        <Property name="text" type="java.lang.String" value="Avanzar Estado"/>
       </Properties>
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnavanzarActionPerformed"/>
@@ -601,7 +569,7 @@
         <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
           <Font name="Segoe UI" size="18" style="1"/>
         </Property>
-        <Property name="text" type="java.lang.String" value="TOTAL"/>
+        <Property name="text" type="java.lang.String" value="Recaudaci&#xf3;n Proyectada Total"/>
       </Properties>
     </Component>
     <Component class="javax.swing.JLabel" name="lbtotal">
@@ -724,12 +692,12 @@
       <SubComponents>
         <Component class="javax.swing.JCheckBox" name="chkgamer">
           <Properties>
-            <Property name="text" type="java.lang.String" value="Gamer"/>
+            <Property name="text" type="java.lang.String" value="Es Laptop Gamer"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JCheckBox" name="chkrepuesto">
           <Properties>
-            <Property name="text" type="java.lang.String" value="Repuesto"/>
+            <Property name="text" type="java.lang.String" value="Repuesto importado"/>
           </Properties>
           <Events>
             <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="chkrepuestoActionPerformed"/>

@@ -44,11 +44,6 @@ public class FrmTechRepair extends javax.swing.JFrame {
     private void initComponents() {
 
         buttonGroup1 = new javax.swing.ButtonGroup();
-        buttonGroup2 = new javax.swing.ButtonGroup();
-        buttonGroup3 = new javax.swing.ButtonGroup();
-        jLabel7 = new javax.swing.JLabel();
-        jScrollPane1 = new javax.swing.JScrollPane();
-        jTable1 = new javax.swing.JTable();
         jLabel1 = new javax.swing.JLabel();
         jPanel1 = new javax.swing.JPanel();
         jLabel2 = new javax.swing.JLabel();
@@ -56,7 +51,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
         jLabel3 = new javax.swing.JLabel();
         txtfalla = new javax.swing.JTextField();
         jLabel4 = new javax.swing.JLabel();
-        cmbtipoequipo = new javax.swing.JComboBox<>();
+        cmbTipoEquipo = new javax.swing.JComboBox<>();
         jPanel2 = new javax.swing.JPanel();
         rdnormal = new javax.swing.JRadioButton();
         rdprioritario = new javax.swing.JRadioButton();
@@ -85,21 +80,6 @@ public class FrmTechRepair extends javax.swing.JFrame {
         chkgamer = new javax.swing.JCheckBox();
         chkrepuesto = new javax.swing.JCheckBox();
 
-        jLabel7.setText("jLabel7");
-
-        jTable1.setModel(new javax.swing.table.DefaultTableModel(
-            new Object [][] {
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null}
-            },
-            new String [] {
-                "Title 1", "Title 2", "Title 3", "Title 4"
-            }
-        ));
-        jScrollPane1.setViewportView(jTable1);
-
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
@@ -116,8 +96,8 @@ public class FrmTechRepair extends javax.swing.JFrame {
         jLabel4.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
         jLabel4.setText("Tipo de Equipo");
 
-        cmbtipoequipo.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Smartphone", "Laptop", "Consola de Videojuegos", " " }));
-        cmbtipoequipo.addActionListener(this::cmbtipoequipoActionPerformed);
+        cmbTipoEquipo.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Smartphone", "Laptop", "Consola de Videojuegos" }));
+        cmbTipoEquipo.addActionListener(this::cmbtipoequipoActionPerformed);
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -132,7 +112,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(jPanel1Layout.createSequentialGroup()
-                                .addComponent(cmbtipoequipo, javax.swing.GroupLayout.PREFERRED_SIZE, 187, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(cmbTipoEquipo, javax.swing.GroupLayout.PREFERRED_SIZE, 187, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(0, 250, Short.MAX_VALUE))
                             .addGroup(jPanel1Layout.createSequentialGroup()
                                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -158,7 +138,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 34, Short.MAX_VALUE)
                 .addComponent(jLabel4)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(cmbtipoequipo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(cmbTipoEquipo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(27, 27, 27))
         );
 
@@ -171,7 +151,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
         rdprioritario.setText("Prioritario");
 
         buttonGroup1.add(rdgarantia);
-        rdgarantia.setText("Garantia");
+        rdgarantia.setText("Garantía");
 
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
@@ -199,9 +179,9 @@ public class FrmTechRepair extends javax.swing.JFrame {
 
         jPanel3.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Servicios", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Segoe UI", 0, 18))); // NOI18N
 
-        chkrespaldo.setText("Respaldo");
+        chkrespaldo.setText("Respaldo de datos");
 
-        chklimpieza.setText("Limpieza");
+        chklimpieza.setText("Limpieza interna");
 
         javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
         jPanel3.setLayout(jPanel3Layout);
@@ -231,7 +211,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
 
         jPanel4.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Reemplazo", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Segoe UI", 0, 18))); // NOI18N
 
-        chkpantalla.setText("Cambio Pantalla");
+        chkpantalla.setText("Cambio de pantalla");
 
         javax.swing.GroupLayout jPanel4Layout = new javax.swing.GroupLayout(jPanel4);
         jPanel4.setLayout(jPanel4Layout);
@@ -252,7 +232,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
         jLabel9.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
         jLabel9.setText("Filtro");
 
-        cmbfiltro.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "TODOS", "RECIBIDO", "EN_DIAGNOSTICO", "LISTO_ENTREGA", " " }));
+        cmbfiltro.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "TODOS", "RECIBIDO", "EN_DIAGNOSTICO", "LISTO_ENTREGA" }));
         cmbfiltro.addActionListener(this::cmbfiltroActionPerformed);
 
         tbregistro.setModel(new javax.swing.table.DefaultTableModel(
@@ -260,7 +240,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
 
             },
             new String [] {
-                "Orden", "Cliente", "Tipo", "Especificacion", "Urgencia", "Estado", "Presupuesto"
+                "Orden", "Cliente", "Tipo", "Especificación", "Urgencia", "Estado", "Presupuesto"
             }
         ) {
             boolean[] canEdit = new boolean [] {
@@ -273,14 +253,14 @@ public class FrmTechRepair extends javax.swing.JFrame {
         });
         jScrollPane2.setViewportView(tbregistro);
 
-        btnregistrar.setText("REGISTRAR");
+        btnregistrar.setText("Registrar Orden");
         btnregistrar.addActionListener(this::btnregistrarActionPerformed);
 
-        btnavanzar.setText("AVANZAR");
+        btnavanzar.setText("Avanzar Estado");
         btnavanzar.addActionListener(this::btnavanzarActionPerformed);
 
         jLabel10.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        jLabel10.setText("TOTAL");
+        jLabel10.setText("Recaudación Proyectada Total");
 
         lbtotal.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         lbtotal.setText("0.00");
@@ -319,9 +299,9 @@ public class FrmTechRepair extends javax.swing.JFrame {
 
         jPanel5.setBorder(javax.swing.BorderFactory.createTitledBorder(null, "Información PC", javax.swing.border.TitledBorder.DEFAULT_JUSTIFICATION, javax.swing.border.TitledBorder.DEFAULT_POSITION, new java.awt.Font("Segoe UI", 0, 18))); // NOI18N
 
-        chkgamer.setText("Gamer");
+        chkgamer.setText("Es Laptop Gamer");
 
-        chkrepuesto.setText("Repuesto");
+        chkrepuesto.setText("Repuesto importado");
         chkrepuesto.addActionListener(this::chkrepuestoActionPerformed);
 
         javax.swing.GroupLayout jPanel5Layout = new javax.swing.GroupLayout(jPanel5);
@@ -483,7 +463,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
                 opcionUrgencia = "NORMAL";
             }
             
-            String opcion = cmbtipoequipo.getSelectedItem().toString();
+            String opcion = cmbTipoEquipo.getSelectedItem().toString();
             
             if(opcion.equals("Smartphone")){
                 //cliente,falla,urgencia,horas,respaldo,limpieza,sistema operativo, cambiopantalla
@@ -566,7 +546,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
     }//GEN-LAST:event_cmbfiltroActionPerformed
     
     public void actualizarControles(){
-        String opcion = cmbtipoequipo.getSelectedItem().toString();
+        String opcion = cmbTipoEquipo.getSelectedItem().toString();
         
         if(opcion.equals("Smartphone")){
             //objetos que se habilitan
@@ -668,8 +648,6 @@ public class FrmTechRepair extends javax.swing.JFrame {
     private javax.swing.JButton btnavanzar;
     private javax.swing.JButton btnregistrar;
     private javax.swing.ButtonGroup buttonGroup1;
-    private javax.swing.ButtonGroup buttonGroup2;
-    private javax.swing.ButtonGroup buttonGroup3;
     private javax.swing.JCheckBox chkgamer;
     private javax.swing.JCheckBox chklimpieza;
     private javax.swing.JCheckBox chkpantalla;
@@ -677,7 +655,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
     private javax.swing.JCheckBox chkrespaldo;
     private javax.swing.JComboBox<String> cmbfiltro;
     private javax.swing.JComboBox<String> cmbsistema;
-    private javax.swing.JComboBox<String> cmbtipoequipo;
+    private javax.swing.JComboBox<String> cmbTipoEquipo;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel10;
     private javax.swing.JLabel jLabel2;
@@ -685,7 +663,6 @@ public class FrmTechRepair extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel4;
     private javax.swing.JLabel jLabel5;
     private javax.swing.JLabel jLabel6;
-    private javax.swing.JLabel jLabel7;
     private javax.swing.JLabel jLabel8;
     private javax.swing.JLabel jLabel9;
     private javax.swing.JPanel jPanel1;
@@ -694,9 +671,7 @@ public class FrmTechRepair extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel4;
     private javax.swing.JPanel jPanel5;
     private javax.swing.JPanel jPanel6;
-    private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
-    private javax.swing.JTable jTable1;
     private javax.swing.JLabel lbtotal;
     private javax.swing.JRadioButton rdgarantia;
     private javax.swing.JRadioButton rdnormal;
@@ -707,16 +682,4 @@ public class FrmTechRepair extends javax.swing.JFrame {
     private javax.swing.JTextField txtcliente;
     private javax.swing.JTextField txtfalla;
     // End of variables declaration//GEN-END:variables
-
-    private EquipoReparacion Smartphone(String nombre, String falla, String opcionUrgencia, int horas, boolean selected, boolean selected0, String toString, boolean selected1) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
-
-    private EquipoReparacion Laptop(String nombre, String falla, String opcionUrgencia, int horas, boolean selected, boolean selected0, boolean selected1, boolean selected2) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
-
-    private EquipoReparacion ConsolaVideojuegos(String nombre, String falla, String opcionUrgencia, int horas, boolean selected, boolean selected0, int controles) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
 }
