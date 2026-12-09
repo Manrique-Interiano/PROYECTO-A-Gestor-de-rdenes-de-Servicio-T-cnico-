@@ -88,4 +88,10 @@ public class Laptop extends EquipoReparacion{
         return gamer + " | " + repuesto;
     }
     
+    @Override 
+    public String getTipo(){
+        
+        return "Laptop";
+    }
+    
 }

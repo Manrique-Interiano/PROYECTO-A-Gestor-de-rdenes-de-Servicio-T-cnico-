@@ -79,5 +79,11 @@ public class Smartphone extends EquipoReparacion {
         return "Sistema Operativo: " + getSistemaOperativo() + " | " + "Cambio de pantalla: " + opcionPantalla;
     }
     
+    @Override 
+    public String getTipo(){
+        
+        return "Smartphone";
+    }
+    
     
 }

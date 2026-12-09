@@ -175,6 +175,8 @@ public abstract class EquipoReparacion {
      
      public abstract String getEspecificacionTecnica();
      
+     public abstract String getTipo();
+     
     }
     
     

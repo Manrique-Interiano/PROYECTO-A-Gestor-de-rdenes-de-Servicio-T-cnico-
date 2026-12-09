@@ -57,4 +57,10 @@ public class ConsolaVideojuegos extends EquipoReparacion{
         return "Controles : " + getCantidadControles();
     }
     
+    @Override 
+    public String getTipo(){
+        
+        return "Consola de Videojuegos";
+    }
+    
 }
