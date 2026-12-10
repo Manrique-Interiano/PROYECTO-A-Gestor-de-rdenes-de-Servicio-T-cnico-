@@ -24,6 +24,7 @@ public class TechRepair {
         //EquipoReparacion cliente = new EquipoReparacion("Manrique Interiano", "Tiene un problema con la Pantalla", "GARANTIA",25, 1,1);
         
         //nombreCliente, fallaReportada, urgencia, horasManoObra, respaldoDatos, limpiezaInterna, cambioPantalla, sistemaOperativo
+        /*
         EquipoReparacion samsung = new Smartphone("Manrique",  "Tiene un problema con la pantalla","GARANTIA",4, true, false, "Android",true);
         
         System.out.println(samsung.getCodigoOrden());
@@ -71,7 +72,7 @@ public class TechRepair {
         System.out.println("Ordenes Registradas : " + ordenes.getOrdenes().size());
         System.out.println("Recaudacion total :" +ordenes.calcularRecaudacion("TODOS"));
         
-        
+        */
     }
 
     
